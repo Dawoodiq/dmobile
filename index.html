@@ -1,3 +1,8 @@
+
+
+
+رمز HTML
+index
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -44,6 +49,16 @@ body{background:var(--bg);color:var(--text);font-size:14px}
 }
 .pub-topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 24px; background: #0b1120; border-bottom: 1px solid var(--pub-border); }
 .pub-topbar-links { display: flex; gap: 10px; font-size: 13px; flex-wrap: wrap; align-items: center; }
+.pub-account-actions { display: flex; align-items: center; gap: 8px; }
+.pub-account-btn { background: rgba(255,255,255,0.05); border: 1px solid rgba(148,163,184,0.18); border-radius: 8px; padding: 6px 12px; color: #cbd5e1; cursor: pointer; font-family: inherit; font-size: 12px; font-weight: 700; }
+.pub-account-btn:hover { border-color: var(--pub-accent); color: #fff; }
+.pub-account-name { color: var(--pub-accent); font-size: 12px; font-weight: 800; }
+.pub-member-badge { display: inline-flex; align-items: center; gap: 5px; background: rgba(45, 212, 191, 0.14); color: var(--pub-accent); border: 1px solid rgba(45, 212, 191, 0.35); border-radius: 999px; padding: 2px 9px; font-size: 11px; font-weight: 800; }
+.member-section-box { background: var(--pub-bg); border: 1px solid var(--pub-border); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+.member-order-card { background: var(--pub-surface); border: 1px solid var(--pub-border); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+.member-order-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.member-order-items { font-size: 12px; color: #cbd5e1; line-height: 1.7; }
+.pub-wholesale-only-tag { display: inline-flex; align-items: center; gap: 5px; background: rgba(245, 158, 11, 0.14); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 7px; padding: 2px 8px; font-size: 10px; font-weight: 800; margin-bottom: 8px; align-self: flex-start; }
 .pub-nav-pill { background: var(--pub-surface); border: 1px solid var(--pub-border); color: #e2e8f0; padding: 6px 16px; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; transition: 0.25s; }
 .pub-nav-pill:hover, .pub-nav-pill.active { background: var(--pub-accent-soft); border-color: var(--pub-accent); color: #fff; }
 .pub-nav-pill i { color: var(--pub-accent); }
@@ -172,10 +187,46 @@ body{background:var(--bg);color:var(--text);font-size:14px}
 
 .floating-cart { position: fixed; bottom: 24px; left: 24px; background: linear-gradient(135deg, #0d9488, #0284c7); color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: 0 6px 20px rgba(2, 132, 199, 0.4); z-index: 1000; cursor: pointer; transition: 0.3s; }
 .floating-cart:hover { transform: scale(1.08); }
+.floating-message { position: fixed; bottom: 24px; right: 24px; z-index: 1000; border: 0; border-radius: 50px; padding: 14px 20px; background: var(--pub-accent); color: #0f172a; box-shadow: 0 6px 20px rgba(45,212,191,.3); font: inherit; font-weight: 900; cursor: pointer; }
+.pub-contact-cta { margin: 0 24px 24px; padding: 22px; border: 1px solid rgba(45,212,191,.3); border-radius: 18px; background: linear-gradient(120deg,rgba(45,212,191,.12),rgba(56,189,248,.08)); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.pub-contact-cta h3 { color: #f8fafc; font-size: 17px; margin-bottom: 4px; }
+.pub-contact-cta p { color: var(--pub-muted); font-size: 13px; }
+.pub-contact-btn { flex-shrink: 0; border: 0; border-radius: 10px; padding: 10px 16px; background: var(--pub-accent); color: #0f172a; font: inherit; font-weight: 900; cursor: pointer; }
+.message-unread-badge { display: inline-flex; min-width: 20px; height: 20px; align-items: center; justify-content: center; margin-right: auto; padding: 0 6px; border-radius: 20px; background: #ef4444; color: white; font-size: 11px; font-weight: 900; }
+.message-row-unread td { background: #fffbeb; }
+.message-details { white-space: pre-wrap; line-height: 1.8; overflow-wrap: anywhere; }
+.message-admin-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.message-auth-note { padding: 16px; border-radius: 10px; background: #eff6ff; color: #1e40af; line-height: 1.8; }
+@media(max-width:600px) {
+  .pub-topbar { padding: 8px 12px; gap: 8px; align-items: flex-start; }
+  .pub-topbar-links { gap: 6px; }
+  .pub-account-actions { flex-wrap: wrap; justify-content: flex-end; }
+  .pub-account-name { display: none; }
+  .pub-account-btn { padding: 5px 8px; font-size: 11px; }
+  .floating-message { right: 14px; bottom: 14px; padding: 12px 15px; }
+  .floating-cart { left: 14px; bottom: 14px; }
+  .pub-contact-cta { margin-right: 14px; margin-left: 14px; flex-direction: column; align-items: stretch; }
+  .pub-header { padding: 10px 12px; }
+  .pub-logo { gap: 8px; }
+  .logo-emblem { width: 40px; height: 40px; }
+  .logo-title { font-size: 15px; }
+  .logo-subtitle { font-size: 9px; }
+  .header-actions { gap: 6px; }
+  .header-actions .pub-contact-btn { padding: 9px 10px; }
+  .header-actions .pub-contact-label { display: none; }
+}
 
 .pub-modal .modal { background: #1e293b; color: #f8fafc; border: 1px solid rgba(45, 212, 191, 0.3); max-width: 820px; border-radius: 22px; }
 .pub-modal .modal-header { border-bottom: 1px solid var(--pub-border); padding: 14px 22px; }
 .pub-modal .modal-close { color: #94a3b8; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+.pub-modal .guest-message-form .form-group label { color: #e2e8f0; }
+.pub-modal .guest-message-form .form-group input,
+.pub-modal .guest-message-form .form-group select,
+.pub-modal .guest-message-form .form-group textarea { background: #0f172a; border-color: rgba(148,163,184,.25); color: #f8fafc; }
+.pub-modal .guest-message-form .form-group input::placeholder,
+.pub-modal .guest-message-form .form-group textarea::placeholder { color: #94a3b8; }
+.pub-modal .customer-auth-form .form-group label { color: #e2e8f0; }
+.pub-modal .customer-auth-form .form-group input { background: #0f172a; border-color: rgba(148,163,184,.25); color: #f8fafc; }
 .pub-product-detail { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center; }
 @media(max-width:680px) { .pub-product-detail { grid-template-columns: 1fr; } }
 .pp-info { text-align: right; }
@@ -317,8 +368,9 @@ body{background:var(--bg);color:var(--text);font-size:14px}
 <div id="publicSite">
   <div class="pub-topbar">
     <div class="pub-topbar-links" id="pubTopbarLinks"></div>
-    <div>
-      <button onclick="showLogin()" style="background:rgba(255,255,255,0.05); border:1px solid rgba(148,163,184,0.18); border-radius:8px; padding:5px 12px; color:#cbd5e1; cursor:pointer; font-size:12px;"><i class="fas fa-lock"></i> الإدارة</button>
+    <div class="pub-account-actions">
+      <div id="pubCustomerAuthActions"></div>
+      <button class="pub-account-btn" onclick="showLogin()"><i class="fas fa-lock"></i> الإدارة</button>
     </div>
   </div>
 
@@ -352,6 +404,7 @@ body{background:var(--bg);color:var(--text);font-size:14px}
     </div>
 
     <div class="header-actions">
+      <button class="pub-contact-btn" onclick="openGuestMessageModal()" aria-label="أوصِ بقطعة أو راسل الإدارة" title="أوصِ بقطعة أو راسل الإدارة"><i class="fas fa-comment-dots"></i> <span class="pub-contact-label">أوصِ بقطعة / راسلنا</span></button>
       <button class="cart-btn" onclick="openCart()">
         <i class="fas fa-shopping-bag"></i> السلة
         <span class="cart-badge" id="cartCount">0</span>
@@ -390,6 +443,11 @@ body{background:var(--bg);color:var(--text);font-size:14px}
       <span class="sub-tag">الأكثر طلباً للورش</span>
     </div>
     <div class="products-grid" id="pubProducts"></div>
+
+    <div class="pub-contact-cta">
+      <div><h3>لم تجد القطعة التي تبحث عنها؟</h3><p>أرسل توصية أو استشارة فنية أو رسالة مباشرة، وسنتواصل معك.</p></div>
+      <button class="pub-contact-btn" onclick="openGuestMessageModal()"><i class="fas fa-paper-plane"></i> أرسل رسالتك</button>
+    </div>
 
     <div id="testimonialsContainer"></div>
 
@@ -459,6 +517,7 @@ body{background:var(--bg);color:var(--text);font-size:14px}
   <div class="floating-cart" onclick="openCart()">
     <i class="fas fa-shopping-basket"></i>
   </div>
+  <button class="floating-message" onclick="openGuestMessageModal()" aria-label="راسل الإدارة"><i class="fas fa-comment-dots"></i> راسل الإدارة</button>
 </div>
 
 <!-- شاشة الدخول -->
@@ -483,12 +542,14 @@ body{background:var(--bg);color:var(--text);font-size:14px}
     <ul class="nav-menu" id="navMenu">
       <li data-sec="dashboard" onclick="navigate('dashboard')"><i class="fas fa-tachometer-alt"></i> لوحة التحكم</li>
       <li data-sec="customers" onclick="navigate('customers')"><i class="fas fa-users"></i> الزبائن</li>
+      <li data-sec="members" onclick="navigate('members')"><i class="fas fa-user-shield"></i> أعضاء الموقع</li>
       <li data-sec="repairs" onclick="navigate('repairs')"><i class="fas fa-tools"></i> الصيانة</li>
       <li data-sec="inventory" onclick="navigate('inventory')"><i class="fas fa-boxes"></i> المخزون</li>
       <li data-sec="invoices" onclick="navigate('invoices')"><i class="fas fa-file-invoice"></i> الفواتير</li>
       <li data-sec="accounts" onclick="navigate('accounts')"><i class="fas fa-wallet"></i> الحسابات</li>
       <li data-sec="employees" onclick="navigate('employees')"><i class="fas fa-user-tie"></i> الموظفون</li>
       <li data-sec="reports" onclick="navigate('reports')"><i class="fas fa-chart-line"></i> التقارير</li>
+      <li data-sec="messages" onclick="navigate('messages')"><i class="fas fa-inbox"></i> الرسائل والتوصيات <span class="message-unread-badge" id="messageUnreadBadge" style="display:none">0</span></li>
       <li style="margin-top:10px; border-top:1px solid #1e293b; padding-top:10px;" class="text-muted">إدارة الموقع</li>
       <li data-sec="categories" onclick="navigate('categories')"><i class="fas fa-list"></i> أقسام الموقع</li>
       <li data-sec="products" onclick="navigate('products')"><i class="fas fa-mobile-screen"></i> منتجات الموقع</li>
@@ -542,17 +603,26 @@ const DB_CACHE = {
   testimonials: [],
   navbar_links: [],
   customers: [],
+  members: [],
   employees: [],
   inventory: [],
   repairs: [],
   invoices: [],
-  transactions: []
+  transactions: [],
+  messages: []
 };
 
 let currentPublicCat = 'all';
 let searchQuery = '';
 let compatSearchQuery = '';
 let compatTypeFilter = 'all';
+let passwordRecoveryInProgress = false;
+let membershipCheckUserId = null;
+let membershipCheckPromise = null;
+let activeCustomerSession = null;
+let customerOrdersCache = [];
+let customerMessagesCache = [];
+const CUSTOMER_ORDERS_STORAGE_KEY = 'dms_member_orders_v1';
 let cart = JSON.parse(localStorage.getItem('dms_cart_v7')) || [];
 
 async function syncAllFromSupabase() {
@@ -655,6 +725,385 @@ function showPublicSite() {
   showStoreView();
   window.scrollTo(0,0);
 }
+function isActiveCustomerLoggedIn() {
+  return Boolean(activeCustomerSession && activeCustomerSession.user && activeCustomerSession.isActive);
+}
+
+function getEffectiveProductPrice(product) {
+  const retailPrice = +product.price || 0;
+  const wholesalePrice = +product.wholesalePrice || 0;
+  if (isActiveCustomerLoggedIn() && wholesalePrice > 0 && wholesalePrice < retailPrice) {
+    return wholesalePrice;
+  }
+  return retailPrice;
+}
+
+function isWholesaleExclusiveItem(item) {
+  const cat = getCategories().find(c => c.id === item.categoryId);
+  const catName = (cat && cat.name) ? String(cat.name) : '';
+  const prodName = String(item.name || '');
+  const prodType = String(item.type || '');
+  const hasWholesalePrice = (+item.wholesalePrice || 0) > 0;
+  return (
+    catName.includes('جملة') ||
+    prodName.includes('جملة') ||
+    prodType.includes('جملة') ||
+    Boolean(item.wholesaleOnly) ||
+    (hasWholesalePrice && prodName.includes('قطع'))
+  );
+}
+
+function renderPublicAuthActions(user = null) {
+  const container = document.getElementById('pubCustomerAuthActions');
+  if (!container) return;
+  if (!user || !isActiveCustomerLoggedIn()) {
+    container.innerHTML = `
+      <button class="pub-account-btn" onclick="openCustomerAuthModal('login')"><i class="fas fa-sign-in-alt"></i> دخول</button>
+      <button class="pub-account-btn" onclick="openCustomerAuthModal('register')"><i class="fas fa-user-plus"></i> تسجيل ورشة / محل</button>`;
+    return;
+  }
+  const meta = user.user_metadata || {};
+  const displayName = meta.shop_name || meta.full_name || user.email;
+  container.innerHTML = `
+    <span class="pub-account-name">${esc(displayName || 'حسابي')}</span>
+    <span class="pub-member-badge"><i class="fas fa-crown"></i> عضو مفعّل</span>
+    <button class="pub-account-btn" onclick="openCustomerAccountModal()"><i class="fas fa-user-circle"></i> حسابي / طلباتي</button>
+    <button class="pub-account-btn" onclick="signOutCustomer()"><i class="fas fa-sign-out-alt"></i> خروج</button>`;
+}
+
+function handleShopImageSelect(e) {
+  const file = e.target.files && e.target.files[0];
+  if (!file) return;
+  if (!file.type.startsWith('image/')) {
+    toast('يرجى اختيار ملف صورة صالح (JPG, PNG, WEBP)', 'error');
+    e.target.value = '';
+    return;
+  }
+  if (file.size > 5 * 1024 * 1024) {
+    toast('حجم الصورة كبير جداً (الحد الأقصى 5MB)', 'error');
+    e.target.value = '';
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    const img = new Image();
+    img.onload = () => {
+      const maxDim = 900;
+      let w = img.width;
+      let h = img.height;
+      if (w > maxDim || h > maxDim) {
+        if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+        else { w = Math.round((w * maxDim) / h); h = maxDim; }
+      }
+      const canvas = document.createElement('canvas');
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.78);
+      const hiddenInput = document.getElementById('regShopPhotoData');
+      const previewEl = document.getElementById('regShopPhotoPreview');
+      if (hiddenInput) hiddenInput.value = dataUrl;
+      if (previewEl) {
+        previewEl.src = dataUrl;
+        previewEl.style.display = 'block';
+      }
+    };
+    img.src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function openCustomerAuthModal(mode = 'login') {
+  const isRegister = mode === 'register';
+  const title = isRegister ? 'تسجيل حساب محل / ورشة صيانة' : 'تسجيل دخول الزبائن والورش';
+  const fields = isRegister ? `
+    <div class="form-row">
+      <div class="form-group"><label>اسم صاحب الصيانة *</label><input name="shopOwnerName" maxlength="120" autocomplete="name" placeholder="الاسم الثلاثي لصاحب المحل" required></div>
+      <div class="form-group"><label>اسم محل الصيانة *</label><input name="shopName" maxlength="140" placeholder="مثال: مركز الربيعي لصيانة الموبايل" required></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>رقم الهاتف (واتساب) *</label><input name="phone" type="tel" maxlength="32" autocomplete="tel" dir="ltr" placeholder="07700000000" required></div>
+      <div class="form-group"><label>المحافظة والمنطقة *</label><input name="cityArea" maxlength="120" placeholder="مثال: بغداد - الكرادة" required></div>
+    </div>
+    <div class="form-group">
+      <label>صورة واضحة للمحل / الورشة (من الخارج أو الداخل) *</label>
+      <input type="file" name="shopPhotoFile" accept="image/*" onchange="handleShopImageSelect(event)" style="padding:8px;" required>
+      <input type="hidden" name="shopPhotoData" id="regShopPhotoData">
+      <img id="regShopPhotoPreview" alt="معاينة صورة المحل" style="max-width:100%;max-height:140px;object-fit:cover;border-radius:10px;margin-top:8px;display:none;border:1px solid rgba(45,212,191,0.35);">
+    </div>
+    <div class="form-group" style="background:rgba(15,23,42,0.7);border:1px solid rgba(148,163,184,0.2);border-radius:12px;padding:12px;font-size:12px;color:#cbd5e1;line-height:1.75;">
+      <div style="font-weight:800;color:#2dd4bf;margin-bottom:6px;"><i class="fas fa-shield-halved"></i> شروط وضوابط عضوية الورش والمحلات:</div>
+      <ul style="padding-right:18px;margin-bottom:10px;">
+        <li>الحساب مخصص لفنيي وأصحاب محلات وورش صيانة الهواتف فقط.</li>
+        <li>البيانات وصورة المحل المدخلة صحيحة وتعود لمحل الصيانة الفعلي.</li>
+        <li><strong>لا تظهر مميزات العضو</strong> (أسعار الجملة، أقسام الجملة الخاصة، وسجل الحساب المفعّل) إلا بعد مراجعة البيانات وتفعيل الحساب من الإدارة حصراً.</li>
+        <li>يحق للإدارة إيقاف العضوية فوراً عند مخالفة شروط التعامل أو إساءة الاستخدام.</li>
+      </ul>
+      <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;font-weight:700;color:#f8fafc;margin:0;">
+        <input type="checkbox" name="acceptTerms" required style="width:auto;margin-top:3px;">
+        <span>أقر بصحة البيانات وصورة المحل وأوافق على شروط العضوية، وأفهم أن مميزات العضو لا تُفعّل إلا بعد موافقة الإدارة حصراً.</span>
+      </label>
+    </div>` : '';
+  const confirmPassword = isRegister ? `
+    <div class="form-group"><label>تأكيد كلمة المرور *</label><input name="confirmPassword" type="password" minlength="8" autocomplete="new-password" required></div>` : '';
+  openModal(title, `
+    <form class="customer-auth-form" onsubmit="submitCustomerAuth(event, '${isRegister ? 'register' : 'login'}')">
+      ${fields}
+      <div class="form-group"><label>البريد الإلكتروني *</label><input name="email" type="email" maxlength="254" autocomplete="email" required></div>
+      <div class="form-row">
+        <div class="form-group"><label>كلمة المرور *</label><input name="password" type="password" minlength="8" autocomplete="${isRegister ? 'new-password' : 'current-password'}" required></div>
+        ${confirmPassword}
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" onclick="closeModal()">إلغاء</button>
+        <button type="submit" class="btn btn-primary">${isRegister ? '<i class="fas fa-user-plus"></i> إرسال طلب التسجيل' : '<i class="fas fa-sign-in-alt"></i> دخول'}</button>
+      </div>
+      ${isRegister ? '' : `<div id="customerAuthNotice" role="alert" style="display:none;margin-top:12px;padding:12px;border-radius:8px;background:#fef3c7;color:#92400e;text-align:center;font-size:13px;">
+        حسابك غير مفعّل أو لم يتم تأكيد بريده بعد. يرجى انتظار تفعيل العضوية من الإدارة، ويمكنك أيضاً إعادة إرسال رابط التأكيد إذا لزم الأمر.
+        <button type="button" class="btn btn-secondary" style="margin-top:10px" onclick="resendCustomerConfirmation(this)">إعادة إرسال رابط التأكيد</button>
+      </div>`}
+      <p style="text-align:center;margin-top:14px;color:#cbd5e1;font-size:13px;">
+        ${isRegister ? 'لديك حساب مفعّل؟' : 'ليس لديك حساب محل/ورشة؟'}
+        <button type="button" onclick="openCustomerAuthModal('${isRegister ? 'login' : 'register'}')" style="background:none;border:0;color:#2dd4bf;font:inherit;font-weight:800;cursor:pointer;">
+          ${isRegister ? 'سجّل الدخول' : 'سجّل الآن'}
+        </button>
+      </p>
+      ${isRegister ? '<p style="margin-top:10px;color:#fbbf24;font-size:11px;text-align:center;font-weight:700;">تنويه: لا تُمنح أي مميزات للعضو قبل تفعيل الحساب من الإدارة حصراً.</p>' : ''}
+    </form>`, true);
+}
+
+async function submitCustomerAuth(e, mode) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  const email = form.elements.namedItem('email').value.trim();
+  const password = form.elements.namedItem('password').value;
+  submitButton.disabled = true;
+  try {
+    if (mode === 'register') {
+      const shopOwnerName = form.elements.namedItem('shopOwnerName').value.trim();
+      const shopName = form.elements.namedItem('shopName').value.trim();
+      const phone = form.elements.namedItem('phone').value.trim();
+      const cityArea = form.elements.namedItem('cityArea').value.trim();
+      const shopPhotoData = (form.elements.namedItem('shopPhotoData') && form.elements.namedItem('shopPhotoData').value) || '';
+      const acceptTerms = Boolean(form.elements.namedItem('acceptTerms') && form.elements.namedItem('acceptTerms').checked);
+
+      if (!shopOwnerName || !shopName || !phone || !cityArea) {
+        throw new Error('يرجى تعبئة اسم صاحب الصيانة، اسم المحل، رقم الهاتف، والمحافظة');
+      }
+      if (!shopPhotoData) {
+        throw new Error('يرجى إرفاق صورة واضحة لمحل الصيانة');
+      }
+      if (!acceptTerms) {
+        throw new Error('يجب الموافقة على شروط العضوية وتفعيل الإدارة أولاً');
+      }
+      if (password !== form.elements.namedItem('confirmPassword').value) {
+        throw new Error('كلمتا المرور غير متطابقتين');
+      }
+
+      const { data, error } = await sb.auth.signUp({
+        email,
+        password,
+        options: {
+          data: {
+            full_name: shopOwnerName,
+            shop_owner_name: shopOwnerName,
+            shop_name: shopName,
+            phone,
+            city_area: cityArea,
+            shop_photo_attached: true,
+            terms_accepted: true,
+            membership_activated: false
+          }
+        }
+      });
+      if (error) throw error;
+
+      // Ensure no active member session or perks are granted before admin activation
+      activeCustomerSession = null;
+      if (data && data.session) {
+        await sb.auth.signOut().catch(() => {});
+      }
+      renderPublicAuthActions(null);
+      if (document.getElementById('publicSite').style.display !== 'none') {
+        renderPublicSite();
+      }
+
+      toast('تم استلام طلب تسجيل المحل بنجاح. حسابك الآن بانتظار مراجعة وتفعيل الإدارة حصراً قبل ظهور مميزات العضو.');
+      closeModal();
+      return;
+    }
+
+    const { data, error } = await sb.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+    const membershipActive = await enforceCustomerMembership(data.session);
+    if (!membershipActive) {
+      submitButton.disabled = false;
+      return;
+    }
+    closeModal();
+    toast('تم تسجيل الدخول بنجاح');
+  } catch (error) {
+    console.error('Customer authentication failed:', error);
+    if (mode === 'login' && (error.code === 'email_not_confirmed' || /email not confirmed/i.test(error.message || ''))) {
+      toast('حسابك بانتظار التفعيل من الإدارة، أو تحقق من تفعيل حسابك ثم حاول مجدداً.', 'error');
+    } else {
+      toast(error.message || 'تعذر إكمال العملية، تحقق من البيانات وحاول مجدداً', 'error');
+    }
+    submitButton.disabled = false;
+  }
+}
+
+async function resendCustomerConfirmation(button) {
+  const form = button.closest('form');
+  const email = form.elements.namedItem('email').value.trim();
+  if (!email) {
+    toast('أدخل بريدك الإلكتروني أولاً', 'error');
+    return;
+  }
+
+  button.disabled = true;
+  try {
+    const { error } = await sb.auth.resend({ type: 'signup', email });
+    if (error) throw error;
+    toast('إذا كان البريد مسجلاً، فسيصلك رابط التأكيد. تحقق أيضاً من البريد غير الهام.');
+  } catch (error) {
+    console.error('Resending customer confirmation failed:', error);
+    toast('تعذر إعادة إرسال رابط التأكيد: ' + (error.message || 'حاول مجدداً لاحقاً'), 'error');
+  } finally {
+    button.disabled = false;
+  }
+}
+
+function openPasswordRecoveryModal() {
+  openModal('تعيين كلمة مرور جديدة', `<form onsubmit="saveRecoveredPassword(event)">
+    <div class="form-group"><label>كلمة المرور الجديدة *</label><input name="password" type="password" minlength="8" autocomplete="new-password" required></div>
+    <div class="form-group"><label>تأكيد كلمة المرور *</label><input name="confirmPassword" type="password" minlength="8" autocomplete="new-password" required></div>
+    <div class="form-actions"><button type="submit" class="btn btn-primary">حفظ كلمة المرور</button></div>
+  </form>`);
+}
+
+async function saveRecoveredPassword(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  const password = form.elements.namedItem('password').value;
+  if (password !== form.elements.namedItem('confirmPassword').value) {
+    toast('كلمتا المرور غير متطابقتين', 'error');
+    return;
+  }
+
+  submitButton.disabled = true;
+  try {
+    const { error } = await sb.auth.updateUser({ password });
+    if (error) throw error;
+    const { error: signOutError } = await sb.auth.signOut();
+    if (signOutError) throw signOutError;
+    passwordRecoveryInProgress = false;
+    closeModal();
+    toast('تم تغيير كلمة المرور. يمكنك تسجيل الدخول بكلمة المرور الجديدة.');
+  } catch (error) {
+    console.error('Updating recovered password failed:', error);
+    toast('تعذر تغيير كلمة المرور: ' + (error.message || 'حاول مجدداً'), 'error');
+    submitButton.disabled = false;
+  }
+}
+
+async function signOutCustomer() {
+  const { error } = await sb.auth.signOut();
+  if (error) {
+    toast('تعذر تسجيل الخروج: ' + error.message, 'error');
+    return;
+  }
+  activeCustomerSession = null;
+  customerOrdersCache = [];
+  customerMessagesCache = [];
+  renderPublicAuthActions(null);
+  if (document.getElementById('publicSite').style.display !== 'none') {
+    if (currentPublicCat !== 'all') {
+      const catObj = getCategories().find(c => c.id === currentPublicCat);
+      if (catObj && String(catObj.name || '').includes('جملة')) {
+        currentPublicCat = 'all';
+      }
+    }
+    renderPublicSite();
+  }
+  toast('تم تسجيل الخروج');
+}
+
+function enforceCustomerMembership(session) {
+  if (!session || !session.user) {
+    activeCustomerSession = null;
+    renderPublicAuthActions(null);
+    return Promise.resolve(false);
+  }
+  if (membershipCheckPromise && membershipCheckUserId === session.user.id) return membershipCheckPromise;
+  const check = (async () => {
+    const { data, error } = await sb.functions.invoke('manage-members', {
+      body: { action: 'enforce_membership' }
+    });
+    if (error) throw error;
+    if (data && data.isActive === true) {
+      activeCustomerSession = { user: session.user, isActive: true, member: data.member || null };
+      renderPublicAuthActions(session.user);
+      if (document.getElementById('publicSite').style.display !== 'none') {
+        renderPublicSite();
+      }
+      return true;
+    }
+
+    activeCustomerSession = null;
+    const { error: signOutError } = await sb.auth.signOut();
+    if (signOutError) throw signOutError;
+    renderPublicAuthActions(null);
+    if (document.getElementById('publicSite').style.display !== 'none') {
+      if (currentPublicCat !== 'all') {
+        const catObj = getCategories().find(c => c.id === currentPublicCat);
+        if (catObj && String(catObj.name || '').includes('جملة')) currentPublicCat = 'all';
+      }
+      renderPublicSite();
+    }
+    toast('عضويتك غير مفعّلة بعد. لا تظهر مميزات العضو إلا بعد التفعيل من الإدارة حصراً.', 'error');
+    return false;
+  })();
+  membershipCheckUserId = session.user.id;
+  membershipCheckPromise = check;
+  return check.finally(() => {
+    if (membershipCheckPromise === check) {
+      membershipCheckPromise = null;
+      membershipCheckUserId = null;
+    }
+  });
+}
+
+sb.auth.onAuthStateChange((event, session) => {
+  if (event === 'PASSWORD_RECOVERY') {
+    passwordRecoveryInProgress = true;
+    activeCustomerSession = null;
+    renderPublicAuthActions(null);
+    openPasswordRecoveryModal();
+    return;
+  }
+  if (passwordRecoveryInProgress || event === 'SIGNED_IN') return;
+  if (!session) {
+    activeCustomerSession = null;
+    renderPublicAuthActions(null);
+    if (document.getElementById('publicSite').style.display !== 'none') {
+      renderPublicSite();
+    }
+    return;
+  }
+  setTimeout(() => {
+    enforceCustomerMembership(session).catch(error => {
+      console.error('Customer membership check failed:', error);
+      activeCustomerSession = null;
+      sb.auth.signOut().catch(signOutError => console.error('Failed to sign out after membership check:', signOutError));
+      toast('تعذر التحقق من حالة العضوية. حاول مجدداً أو تواصل مع الإدارة.', 'error');
+    });
+  }, 0);
+});
+
 function showLogin() {
   document.getElementById('loginUser').value = '';
   document.getElementById('loginPass').value = '';
@@ -672,6 +1121,10 @@ function showApp() {
   document.getElementById('headerShop').textContent = s.shopName || 'داود لخدمات الموبايل';
   const savedSec = sessionStorage.getItem('dms_admin_sec') || 'dashboard';
   navigate(SECTIONS[savedSec] ? savedSec : 'dashboard');
+  initializeMessagesAdmin().catch(error => {
+    console.error('Messages initialization failed:', error);
+    toast('تعذر تحميل الرسائل: ' + error.message, 'error');
+  });
 }
 
 // ==========================================
@@ -701,7 +1154,14 @@ function renderPublicSite() {
     `<a class="pub-nav-pill" onclick="handleNavClick('${l.target}')"><i class="fas ${l.icon}"></i> ${esc(l.label)}</a>`
   ).join('');
 
-  const cats = getCategories();
+  const isMember = isActiveCustomerLoggedIn();
+  const cats = getCategories().filter(c => isMember || !String(c.name || '').includes('جملة'));
+  if (!isMember && currentPublicCat !== 'all') {
+    const selectedCat = getCategories().find(c => c.id === currentPublicCat);
+    if (selectedCat && String(selectedCat.name || '').includes('جملة')) {
+      currentPublicCat = 'all';
+    }
+  }
   document.getElementById('pubCategories').innerHTML = cats.map(c => `
     <div class="cat-card ${currentPublicCat === c.id ? 'active' : ''}" onclick="handleCategoryClick('${c.id}', '${esc(c.name)}')">
       ${c.badge ? `<div class="cat-badge">${esc(c.badge)}</div>` : ''}
@@ -765,9 +1225,15 @@ function filterPublicProducts(catId) {
 function searchPublicProducts(val) { searchQuery = (val || '').toLowerCase(); renderPublicProducts(); }
 
 function renderPublicProducts() {
-  let products = getProducts();
+  const isMember = isActiveCustomerLoggedIn();
+  let products = getProducts().filter(p => isMember || !isWholesaleExclusiveItem(p));
   if (currentPublicCat !== 'all') products = products.filter(p => p.categoryId === currentPublicCat);
   if (searchQuery) products = products.filter(p => (p.name || '').toLowerCase().includes(searchQuery) || (p.brand && p.brand.toLowerCase().includes(searchQuery)) || (p.sku && p.sku.toLowerCase().includes(searchQuery)));
+
+  const titleEl = document.getElementById('pubProductsTitle');
+  if (titleEl && currentPublicCat === 'all') {
+    titleEl.textContent = isMember ? 'المنتجات وقطع غيار الجملة المميزة للأعضاء' : 'المنتجات والقطع المميزة';
+  }
 
   const container = document.getElementById('pubProducts');
   if (products.length === 0) { 
@@ -775,10 +1241,16 @@ function renderPublicProducts() {
     return; 
   }
 
-  container.innerHTML = products.map(p => `
+  container.innerHTML = products.map(p => {
+    const retailPrice = +p.price || 0;
+    const wholesalePrice = +p.wholesalePrice || 0;
+    const hasMemberDiscount = isMember && wholesalePrice > 0 && wholesalePrice < retailPrice;
+    const displayPrice = hasMemberDiscount ? wholesalePrice : retailPrice;
+    const isWholesaleCard = isWholesaleExclusiveItem(p);
+    return `
     <div class="product-card" onclick="viewPublicProduct('${p.id}')">
       <div class="product-img-wrapper">
-        <div class="product-featured-badge"><i class="fas fa-sparkles"></i> مميز</div>
+        <div class="product-featured-badge"><i class="fas fa-sparkles"></i> ${isWholesaleCard ? 'جملة الأعضاء' : 'مميز'}</div>
         ${p.brand ? `<div class="product-brand">${esc(p.brand)}</div>` : ''}
         ${p.image ? `<img src="${p.image}" alt="${esc(p.name)}">` : `<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 24 24' fill='%2394a3b8'><path d='M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z'/></svg>">`}
       </div>
@@ -788,14 +1260,15 @@ function renderPublicProducts() {
           <div class="product-sku">${p.sku ? 'SKU: ' + esc(p.sku) : ''}</div>
         </div>
         <div class="product-name">${esc(p.name)}</div>
-        ${p.wholesalePrice ? `<div class="wholesale-badge"><i class="fas fa-tag"></i> أسعار خاصة لأصحاب الجملة والورش</div>` : ''}
+        ${isWholesaleCard ? `<div class="pub-wholesale-only-tag"><i class="fas fa-boxes-stacked"></i> قطع غيار جملة مخصصة للأعضاء</div>` : ''}
+        ${hasMemberDiscount ? `<div class="wholesale-badge"><i class="fas fa-tag"></i> سعر الجملة للعضو المفعّل (بدلاً من ${fmt(retailPrice)})</div>` : (isMember && wholesalePrice > 0 ? `<div class="wholesale-badge"><i class="fas fa-tag"></i> سعر الجملة للعضو: ${fmt(wholesalePrice)}</div>` : '')}
         <div class="product-bottom">
-          <div class="product-price">${fmt(p.price)}</div>
+          <div class="product-price">${fmt(displayPrice)}</div>
           <button class="btn-add-cart" onclick="event.stopPropagation(); addToCart('${p.id}', 1)"><i class="fas fa-shopping-bag"></i> أضف إلى السلة</button>
         </div>
       </div>
     </div>
-  `).join('');
+  `}).join('');
 }
 
 function filterCompatType(type, btn) {
@@ -898,6 +1371,15 @@ function renderPublicTestimonials() {
 function viewPublicProduct(id) {
   const p = getProducts().find(x => x.id === id);
   if (!p) return;
+  if (!isActiveCustomerLoggedIn() && isWholesaleExclusiveItem(p)) {
+    toast('هذه القطعة مخصصة للأعضاء المسجلين والمفعّلين فقط', 'error');
+    return;
+  }
+  const isMember = isActiveCustomerLoggedIn();
+  const retailPrice = +p.price || 0;
+  const wholesalePrice = +p.wholesalePrice || 0;
+  const hasMemberDiscount = isMember && wholesalePrice > 0 && wholesalePrice < retailPrice;
+  const effectivePrice = hasMemberDiscount ? wholesalePrice : retailPrice;
   openModal('', `
     <div class="pub-product-detail">
       <div class="pp-info">
@@ -913,10 +1395,11 @@ function viewPublicProduct(id) {
           </span>
         </div>
         ${p.description ? `<p style="color:#cbd5e1; font-size:13px; line-height:1.7; margin-bottom:16px;">${esc(p.description)}</p>` : ''}
-        ${p.wholesalePrice ? `<div class="wholesale-badge"><i class="fas fa-tag"></i> سعر الجملة للورش: ${fmt(p.wholesalePrice)}</div>` : ''}
+        ${hasMemberDiscount ? `<div class="wholesale-badge"><i class="fas fa-tag"></i> سعر الجملة المفعّل لحسابك: ${fmt(wholesalePrice)} (السعر العادي: ${fmt(retailPrice)})</div>` : ''}
         <div class="pp-price-wrap">
-          <div class="pp-price">${new Intl.NumberFormat('en-US').format(Math.round(p.price || 0))} <span>د.ع</span></div>
+          <div class="pp-price">${new Intl.NumberFormat('en-US').format(Math.round(effectivePrice))} <span>د.ع</span></div>
         </div>
+        ${isMember && wholesalePrice > 0 ? `<div class="wholesale-badge" style="margin-bottom:16px;"><i class="fas fa-boxes-stacked"></i> سعر الجملة للعضو المفعّل: ${fmt(wholesalePrice)}</div>` : ''}
         <div class="pp-actions">
           <button class="pp-btn-add" onclick="addToCart('${p.id}', document.getElementById('modalQty').innerText); closeModal();">
             <i class="fas fa-shopping-bag"></i> أضف إلى السلة
@@ -943,14 +1426,80 @@ function changeModalQty(amt) {
   el.innerText = val;
 }
 
+function openGuestMessageModal() {
+  openModal('توصية قطعة أو مراسلة الإدارة', `
+    <p style="color:#cbd5e1;line-height:1.8;margin-bottom:14px;">أرسل طلب توصية قطعة غير متوفرة، أو استشارة فنية، أو رسالة مباشرة للإدارة.</p>
+    <form class="guest-message-form" onsubmit="submitGuestMessage(event)">
+      <div class="form-group"><label>نوع الرسالة *</label>
+        <select name="messageType" required>
+          <option value="part_request">طلب توصية قطعة غير متوفرة</option>
+          <option value="technical_consultation">استشارة فنية</option>
+          <option value="direct_message">رسالة مباشرة للإدارة</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>الاسم *</label><input name="name" maxlength="120" autocomplete="name" required></div>
+        <div class="form-group"><label>رقم الهاتف *</label><input name="phone" type="tel" maxlength="32" autocomplete="tel" dir="ltr" required></div>
+      </div>
+      <div class="form-group"><label>تفاصيل الطلب *</label><textarea name="details" maxlength="4000" rows="4" placeholder="اكتب اسم القطعة أو موديل الجهاز أو تفاصيل الاستشارة..." required></textarea></div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" onclick="closeModal()">إلغاء</button>
+        <button type="submit" class="btn btn-success" style="background:#2dd4bf;color:#0f172a;"><i class="fas fa-paper-plane"></i> إرسال</button>
+      </div>
+    </form>
+  `, true);
+}
+
+async function submitGuestMessage(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  const message = {
+    id: genId('MSG'),
+    message_type: form.elements.namedItem('messageType').value,
+    name: form.elements.namedItem('name').value.trim(),
+    phone: form.elements.namedItem('phone').value.trim(),
+    details: form.elements.namedItem('details').value.trim(),
+    is_read: false,
+    is_replied: false,
+    created_at: new Date().toISOString()
+  };
+  if (!message.name || !message.phone || !message.details) {
+    toast('يرجى إكمال جميع الحقول', 'error');
+    return;
+  }
+  submitButton.disabled = true;
+  try {
+    const { error } = await sb.from('messages').insert(message);
+    if (error) throw error;
+    closeModal();
+    toast('وصلت رسالتك بنجاح، سنتواصل معك قريباً');
+  } catch (error) {
+    console.error('Guest message submission failed:', error);
+    toast('تعذر إرسال الرسالة. يرجى المحاولة لاحقاً', 'error');
+    submitButton.disabled = false;
+  }
+}
+
 // ==========================================
 // Cart & Guest Checkout
 // ==========================================
 function addToCart(id, qty) {
   const p = getProducts().find(x => x.id === id);
   if (!p) return;
+  if (!isActiveCustomerLoggedIn() && isWholesaleExclusiveItem(p)) {
+    toast('قطع غيار الجملة متاحة للأعضاء المسجلين والمفعّلين فقط', 'error');
+    return;
+  }
+  const unitPrice = getEffectiveProductPrice(p);
+  const addQty = Math.max(1, parseInt(qty, 10) || 1);
   const existing = cart.find(item => item.id === id);
-  if (existing) { existing.qty += parseInt(qty); } else { cart.push({ id: p.id, name: p.name, price: p.price, qty: parseInt(qty), brand: p.brand, image: p.image }); }
+  if (existing) {
+    existing.qty += addQty;
+    existing.price = unitPrice;
+  } else {
+    cart.push({ id: p.id, name: p.name, price: unitPrice, qty: addQty, brand: p.brand, image: p.image });
+  }
   localStorage.setItem('dms_cart_v7', JSON.stringify(cart));
   updateCartCount();
   toast('تمت الإضافة إلى السلة');
@@ -987,7 +1536,11 @@ function openCart() {
     `;
   }).join('');
 
-  openModal('سلة المشتريات وإتمام الطلب (Guest Checkout)', `
+  const memberUser = isActiveCustomerLoggedIn() ? activeCustomerSession.user : null;
+  const defaultName = memberUser && memberUser.user_metadata && memberUser.user_metadata.full_name ? memberUser.user_metadata.full_name : '';
+  const defaultPhone = memberUser && memberUser.user_metadata && memberUser.user_metadata.phone ? memberUser.user_metadata.phone : '';
+
+  openModal(memberUser ? 'سلة المشتريات وإتمام الطلب (حساب العضو)' : 'سلة المشتريات وإتمام الطلب (Guest Checkout)', `
     <div style="max-height:36vh; overflow-y:auto; margin-bottom:16px;">${itemsHTML}</div>
     <div style="display:flex; justify-content:space-between; align-items:center; font-size:18px; font-weight:900; padding:12px; background:#0f172a; border-radius:12px; margin-bottom:16px;">
       <span>الإجمالي الكلي:</span>
@@ -995,18 +1548,51 @@ function openCart() {
     </div>
 
     <form onsubmit="processGuestCheckout(event)">
-      <div style="font-size:13px; font-weight:800; color:#38bdf8; margin-bottom:10px;"><i class="fas fa-user-check"></i> بيانات الطلب السريع (Guest Checkout):</div>
+      <div style="font-size:13px; font-weight:800; color:#38bdf8; margin-bottom:10px;">
+        <i class="fas fa-user-check"></i> ${memberUser ? 'تمت تعبئة بيانات حسابك المفعّل تلقائياً:' : 'بيانات الطلب السريع (Guest Checkout):'}
+      </div>
       <div class="form-row">
-        <div class="form-group"><input name="guestName" placeholder="الاسم أو اسم الورشة *" required style="background:#0f172a; border-color:rgba(148,163,184,0.2); color:#fff;"></div>
+        <div class="form-group"><input name="guestName" value="${esc(defaultName)}" placeholder="الاسم أو اسم الورشة *" required style="background:#0f172a; border-color:rgba(148,163,184,0.2); color:#fff;"></div>
         <div class="form-group"><input name="guestCity" placeholder="المحافظة / العنوان *" required style="background:#0f172a; border-color:rgba(148,163,184,0.2); color:#fff;"></div>
       </div>
-      <div class="form-group"><input name="guestPhone" placeholder="رقم الهاتف (واتساب) *" required dir="ltr" style="background:#0f172a; border-color:rgba(148,163,184,0.2); color:#fff;"></div>
+      <div class="form-group"><input name="guestPhone" value="${esc(defaultPhone)}" placeholder="رقم الهاتف (واتساب) *" required dir="ltr" style="background:#0f172a; border-color:rgba(148,163,184,0.2); color:#fff;"></div>
       <button type="submit" class="btn btn-success" style="width:100%; justify-content:center; padding:14px; font-size:15px; background:#2dd4bf; color:#0f172a; font-weight:900; border-radius:12px;">
         <i class="fab fa-whatsapp" style="font-size:19px;"></i> تأكيد وإرسال الطلب عبر واتساب
       </button>
     </form>
     <button class="btn btn-secondary" onclick="clearCart()" style="width:100%; justify-content:center; margin-top:10px; background:rgba(255,255,255,0.06); color:#cbd5e1;">إفراغ السلة</button>
   `, true);
+}
+
+function recordCustomerOrderLocal(orderObj) {
+  try {
+    const raw = JSON.parse(localStorage.getItem(CUSTOMER_ORDERS_STORAGE_KEY) || '{}');
+    const key = orderObj.userId || orderObj.email || 'guest';
+    const list = Array.isArray(raw[key]) ? raw[key] : [];
+    list.unshift(orderObj);
+    raw[key] = list.slice(0, 50);
+    localStorage.setItem(CUSTOMER_ORDERS_STORAGE_KEY, JSON.stringify(raw));
+  } catch (err) {
+    console.warn('Saving local order history failed:', err);
+  }
+}
+
+function getCustomerOrdersHistory(user) {
+  if (!user) return [];
+  try {
+    const raw = JSON.parse(localStorage.getItem(CUSTOMER_ORDERS_STORAGE_KEY) || '{}');
+    const byId = Array.isArray(raw[user.id]) ? raw[user.id] : [];
+    const byEmail = (user.email && Array.isArray(raw[user.email])) ? raw[user.email] : [];
+    const merged = [...byId, ...byEmail];
+    const seen = new Set();
+    return merged.filter(o => {
+      if (!o || !o.id || seen.has(o.id)) return false;
+      seen.add(o.id);
+      return true;
+    }).sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0));
+  } catch (err) {
+    return [];
+  }
 }
 
 function processGuestCheckout(e) {
@@ -1019,11 +1605,34 @@ function processGuestCheckout(e) {
   const s = getSettings();
   const waPhone = s.whatsapp || '9647700000000';
   let total = 0;
-  let waMessage = `*طلب جديد (Guest Checkout) - ${s.shopName || 'داود لخدمات الموبايل'}*\n`;
+  const orderItems = cart.map(item => {
+    const lineTotal = (+item.price || 0) * (+item.qty || 1);
+    total += lineTotal;
+    return { id: item.id, name: item.name, brand: item.brand || '', qty: +item.qty || 1, price: +item.price || 0, lineTotal };
+  });
+
+  if (isActiveCustomerLoggedIn() && activeCustomerSession.user) {
+    recordCustomerOrderLocal({
+      id: genId('ORD'),
+      userId: activeCustomerSession.user.id,
+      email: activeCustomerSession.user.email || '',
+      customerName: guestName,
+      city: guestCity,
+      phone: guestPhone,
+      items: orderItems,
+      total,
+      status: 'تم الإرسال عبر واتساب',
+      createdAt: new Date().toISOString()
+    });
+  }
+
+  let waMessage = `*طلب جديد - ${s.shopName || 'داود لخدمات الموبايل'}*\n`;
+  if (isActiveCustomerLoggedIn() && activeCustomerSession.user) {
+    waMessage += `حساب العضو: ${activeCustomerSession.user.email}\n`;
+  }
   waMessage += `العميل: ${guestName}\nالمحافظة: ${guestCity}\nالهاتف: ${guestPhone}\n\n*المنتجات:*\n`;
-  cart.forEach((item, i) => {
-    total += item.price * item.qty;
-    waMessage += `${i+1}. ${item.name} (${item.brand || ''}) | الكمية: ${item.qty} | ${fmt(item.price * item.qty)}\n`;
+  orderItems.forEach((item, i) => {
+    waMessage += `${i+1}. ${item.name} (${item.brand}) | الكمية: ${item.qty} | ${fmt(item.lineTotal)}\n`;
   });
   waMessage += `\n*الإجمالي:* ${fmt(total)}`;
 
@@ -1033,6 +1642,104 @@ function processGuestCheckout(e) {
   localStorage.setItem('dms_cart_v7', JSON.stringify(cart));
   updateCartCount();
   openGuestReviewModal(guestName, guestCity);
+}
+
+async function openCustomerAccountModal() {
+  if (!isActiveCustomerLoggedIn() || !activeCustomerSession.user) {
+    openCustomerAuthModal('login');
+    return;
+  }
+  const user = activeCustomerSession.user;
+  const meta = user.user_metadata || {};
+  const shopName = meta.shop_name || 'محل / ورشة صيانة';
+  const fullName = meta.shop_owner_name || meta.full_name || 'عضو المتجر';
+  const phone = meta.phone || '-';
+  const cityArea = meta.city_area || '';
+  customerOrdersCache = getCustomerOrdersHistory(user);
+
+  openModal('حسابي / طلباتي', `
+    <div class="member-section-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+        <div>
+          <div style="font-size:17px;font-weight:900;color:#f8fafc;">${esc(shopName)}</div>
+          <div style="font-size:12px;color:#cbd5e1;font-weight:700;">صاحب الصيانة: ${esc(fullName)}${cityArea ? ' • ' + esc(cityArea) : ''}</div>
+          <div style="font-size:12px;color:#94a3b8;" dir="ltr">${esc(user.email || '')}</div>
+        </div>
+        <span class="pub-member-badge"><i class="fas fa-check-circle"></i> العضوية مفعّلة</span>
+      </div>
+      <div class="form-row" style="margin-bottom:0;font-size:13px;color:#cbd5e1;">
+        <div><strong>رقم الهاتف:</strong> <span dir="ltr">${esc(phone)}</span></div>
+        <div><strong>مزايا الحساب:</strong> قطع غيار الجملة وأسعار الجملة المفعّلة</div>
+      </div>
+    </div>
+
+    <div class="member-section-box">
+      <div style="font-size:15px;font-weight:800;color:#2dd4bf;margin-bottom:10px;"><i class="fas fa-bag-shopping"></i> سجل مشترياتي وطلباتي (${customerOrdersCache.length})</div>
+      <div id="memberOrdersList">${renderMemberOrdersList(customerOrdersCache)}</div>
+    </div>
+
+    <div class="member-section-box" style="margin-bottom:0;">
+      <div style="font-size:15px;font-weight:800;color:#38bdf8;margin-bottom:10px;"><i class="fas fa-envelope-open-text"></i> رسائلي وتوصياتي</div>
+      <div id="memberMessagesList"><p style="color:#94a3b8;font-size:12px;">جاري التحقق من سجل الرسائل...</p></div>
+    </div>
+  `, true);
+
+  loadMemberMessagesHistory(user);
+}
+
+function renderMemberOrdersList(orders) {
+  if (!orders || !orders.length) {
+    return `<p style="color:#94a3b8;font-size:13px;text-align:center;padding:12px;">لا توجد طلبات مسجلة في حسابك بعد. عند إرسال أي طلب من السلة سيظهر هنا تلقائياً.</p>`;
+  }
+  return orders.map(ord => `
+    <div class="member-order-card">
+      <div class="member-order-head">
+        <div>
+          <strong style="color:#f8fafc;">طلب #${esc(ord.id)}</strong>
+          <span style="font-size:11px;color:#94a3b8;margin-right:8px;">${esc(formatMessageDate(ord.createdAt))}</span>
+        </div>
+        <span class="badge badge-success">${esc(ord.status || 'مرسل')}</span>
+      </div>
+      <div class="member-order-items">
+        ${(ord.items || []).map(it => `• ${esc(it.name)} (${it.qty} × ${fmt(it.price)}) = <strong>${fmt(it.lineTotal)}</strong>`).join('<br>')}
+      </div>
+      <div style="margin-top:8px;padding-top:8px;border-top:1px solid rgba(148,163,184,0.14);display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;">
+        <span>العنوان: ${esc(ord.city || '-')}</span>
+        <strong style="color:#2dd4bf;">الإجمالي: ${fmt(ord.total)}</strong>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function loadMemberMessagesHistory(user) {
+  const container = document.getElementById('memberMessagesList');
+  if (!container) return;
+  try {
+    const phone = (user.user_metadata && user.user_metadata.phone) ? String(user.user_metadata.phone).trim() : '';
+    let query = sb.from('messages').select('id, message_type, name, phone, details, is_replied, created_at').order('created_at', { ascending: false }).limit(15);
+    if (phone) {
+      query = query.eq('phone', phone);
+    }
+    const { data, error } = await query;
+    if (error) throw error;
+    customerMessagesCache = data || [];
+    if (!customerMessagesCache.length) {
+      container.innerHTML = `<p style="color:#94a3b8;font-size:13px;text-align:center;padding:10px;">لا توجد رسائل أو توصيات مطابقة لبيانات حسابك حالياً.</p>`;
+      return;
+    }
+    container.innerHTML = customerMessagesCache.map(msg => `
+      <div class="member-order-card">
+        <div class="member-order-head">
+          <span class="badge badge-info">${esc(MESSAGE_TYPES[msg.message_type] || msg.message_type)}</span>
+          <span style="font-size:11px;color:#94a3b8;">${esc(formatMessageDate(msg.created_at))}</span>
+        </div>
+        <div class="member-order-items">${esc(msg.details || '')}</div>
+        <div style="margin-top:6px;font-size:11px;color:${msg.is_replied ? '#2dd4bf' : '#fbbf24'};">${msg.is_replied ? 'تم الرد من الإدارة' : 'بانتظار مراجعة الإدارة'}</div>
+      </div>
+    `).join('');
+  } catch (err) {
+    container.innerHTML = `<p style="color:#94a3b8;font-size:12px;">يمكنك إرسال توصية أو رسالة جديدة من زر "أوصِ بقطعة / راسلنا" في أي وقت.</p>`;
+  }
 }
 
 function openGuestReviewModal(defaultName = '', defaultCity = '') {
@@ -1380,22 +2087,469 @@ function login() {
     toast('اسم المستخدم أو كلمة المرور غير صحيحة', 'error');
   }
 }
-function logout() {
+async function logout() {
   if (!confirm('تسجيل الخروج؟')) return;
+  const { error } = await sb.auth.signOut();
+  if (error) {
+    toast('تعذر إنهاء جلسة Supabase: ' + error.message, 'error');
+    return;
+  }
+  stopMessagesRealtime();
+  DB_CACHE.messages = [];
+  messagesAdminReady = false;
+  updateUnreadMessageBadge();
   sessionStorage.removeItem('dms_auth');
   sessionStorage.removeItem('dms_admin_sec');
   showPublicSite();
 }
 
+let messagesAdminReady = false;
+let messagesRealtimeChannel = null;
+let messageFilter = 'all';
+const MESSAGE_TYPES = {
+  part_request: 'طلب توصية قطعة',
+  technical_consultation: 'استشارة فنية',
+  direct_message: 'رسالة للإدارة'
+};
+
+function updateUnreadMessageBadge() {
+  const badge = document.getElementById('messageUnreadBadge');
+  if (!badge) return;
+  const count = DB_CACHE.messages.filter(message => !message.is_read).length;
+  badge.textContent = count > 99 ? '99+' : String(count);
+  badge.style.display = count ? 'inline-flex' : 'none';
+}
+
+function renderMessagesAdmin() {
+  if (!messagesAdminReady) {
+    return `<div class="card"><div class="card-header"><h3>الرسائل والتوصيات</h3></div>
+      <div class="message-auth-note">لحماية أسماء الزوار وأرقام هواتفهم، يتطلب صندوق الرسائل جلسة إدارة آمنة من Supabase Auth. أنشئ حساب الإدارة من لوحة Supabase ثم سجّل الدخول هنا.</div>
+      <div class="form-actions"><button class="btn btn-primary" onclick="openMessagesAuthModal()"><i class="fas fa-lock"></i> تسجيل الدخول الآمن</button></div>
+    </div>`;
+  }
+  const list = DB_CACHE.messages.filter(message => {
+    if (messageFilter === 'unread') return !message.is_read;
+    if (messageFilter === 'unreplied') return !message.is_replied;
+    return true;
+  });
+  return `<div class="card">
+    <div class="card-header">
+      <h3>الرسائل والتوصيات (${DB_CACHE.messages.length})</h3>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="badge badge-danger">غير مقروءة: ${DB_CACHE.messages.filter(message => !message.is_read).length}</span>
+        <button class="btn btn-secondary btn-sm" onclick="loadAdminMessages()"><i class="fas fa-rotate"></i> تحديث</button>
+      </div>
+    </div>
+    <div class="search-box"><select onchange="messageFilter=this.value; navigate('messages')">
+      <option value="all" ${messageFilter === 'all' ? 'selected' : ''}>كل الرسائل</option>
+      <option value="unread" ${messageFilter === 'unread' ? 'selected' : ''}>غير المقروءة</option>
+      <option value="unreplied" ${messageFilter === 'unreplied' ? 'selected' : ''}>بانتظار الرد</option>
+    </select></div>
+    ${list.length ? `<table class="table"><thead><tr><th>النوع</th><th>الاسم / الهاتف</th><th>التفاصيل</th><th>الحالة</th><th>التاريخ</th><th>إجراءات</th></tr></thead><tbody>
+      ${list.map(message => `<tr class="${message.is_read ? '' : 'message-row-unread'}">
+        <td><span class="badge badge-info">${esc(MESSAGE_TYPES[message.message_type] || message.message_type)}</span></td>
+        <td><strong>${esc(message.name)}</strong><div class="sub" dir="ltr">${esc(message.phone)}</div></td>
+        <td>${esc(message.details.length > 90 ? message.details.slice(0, 90) + '…' : message.details)}</td>
+        <td><span class="badge ${message.is_read ? 'badge-success' : 'badge-warning'}">${message.is_read ? 'مقروءة' : 'جديدة'}</span>
+          <div class="sub">${message.is_replied ? 'تم الرد' : 'بانتظار الرد'}</div></td>
+        <td>${esc(formatMessageDate(message.created_at))}</td>
+        <td><div class="message-admin-actions">
+          <button class="btn btn-sm btn-primary btn-icon" title="عرض التفاصيل" onclick="viewAdminMessage('${esc(message.id)}')"><i class="fas fa-eye"></i></button>
+          <button class="btn btn-sm btn-success btn-icon" title="فتح واتساب" onclick="replyToMessage('${esc(message.id)}')"><i class="fab fa-whatsapp"></i></button>
+          <button class="btn btn-sm ${message.is_read ? 'btn-warning' : 'btn-secondary'} btn-icon" title="${message.is_read ? 'تمييز كغير مقروءة' : 'تمييز كمقروءة'}" onclick="setMessageStatus('${esc(message.id)}','is_read',${!message.is_read})"><i class="fas ${message.is_read ? 'fa-envelope' : 'fa-envelope-open'}"></i></button>
+          <button class="btn btn-sm ${message.is_replied ? 'btn-secondary' : 'btn-warning'} btn-icon" title="${message.is_replied ? 'إلغاء حالة تم الرد' : 'تمييز تم الرد'}" onclick="setMessageStatus('${esc(message.id)}','is_replied',${!message.is_replied})"><i class="fas fa-reply"></i></button>
+          <button class="btn btn-sm btn-danger btn-icon" title="حذف" onclick="deleteAdminMessage('${esc(message.id)}')"><i class="fas fa-trash"></i></button>
+        </div></td>
+      </tr>`).join('')}
+    </tbody></table>` : `<p style="text-align:center;padding:30px;color:var(--muted)">لا توجد رسائل في هذا التصنيف.</p>`}
+  </div>`;
+}
+
+function formatMessageDate(value) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? '-' : date.toLocaleString('ar-IQ');
+}
+
+function openMessagesAuthModal() {
+  openModal('تسجيل دخول إدارة الرسائل', `<p style="margin-bottom:14px;color:#64748b">استخدم حساب Supabase Auth المخصص للإدارة. لا تستخدم كلمة مرور لوحة المتجر.</p>
+    <form onsubmit="authenticateMessagesAdmin(event)">
+      <div class="form-group"><label>البريد الإلكتروني</label><input name="email" type="email" autocomplete="username" required></div>
+      <div class="form-group"><label>كلمة المرور</label><input name="password" type="password" autocomplete="current-password" required></div>
+      <div class="form-actions"><button type="button" class="btn btn-secondary" onclick="closeModal()">إلغاء</button><button type="submit" class="btn btn-primary"><i class="fas fa-lock"></i> دخول</button></div>
+    </form>`);
+}
+
+async function authenticateMessagesAdmin(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  try {
+    const { error } = await sb.auth.signInWithPassword({
+      email: form.elements.namedItem('email').value.trim(),
+      password: form.elements.namedItem('password').value
+    });
+    if (error) throw error;
+  } catch (error) {
+    toast('فشل تسجيل الدخول الآمن: ' + error.message, 'error');
+    submitButton.disabled = false;
+    return;
+  }
+  closeModal();
+  try {
+    await initializeMessagesAdmin();
+    navigate('messages');
+    toast('تم تسجيل الدخول إلى صندوق الرسائل');
+  } catch (loadError) {
+    toast('تم الدخول لكن تعذر تحميل الرسائل: ' + loadError.message, 'error');
+  }
+}
+
+async function initializeMessagesAdmin() {
+  const { data, error } = await sb.auth.getSession();
+  if (error) throw error;
+  if (!data.session) {
+    messagesAdminReady = false;
+    updateUnreadMessageBadge();
+    return;
+  }
+  const { data: isAdmin, error: authorizationError } = await sb.rpc('is_message_admin');
+  if (authorizationError) throw authorizationError;
+  if (!isAdmin) {
+    messagesAdminReady = false;
+    stopMessagesRealtime();
+    await sb.auth.signOut();
+    throw new Error('هذا الحساب غير مخوّل لإدارة الرسائل');
+  }
+  messagesAdminReady = true;
+  await loadAdminMessages(false);
+  startMessagesRealtime();
+}
+
+async function loadAdminMessages(showNotice = true) {
+  if (!messagesAdminReady) return;
+  const { data, error } = await sb.from('messages').select('*').order('created_at', { ascending: false });
+  if (error) {
+    if (showNotice) toast('تعذر تحميل الرسائل: ' + error.message, 'error');
+    throw error;
+  }
+  DB_CACHE.messages = data || [];
+  updateUnreadMessageBadge();
+  if (sessionStorage.getItem('dms_admin_sec') === 'messages') navigate('messages');
+}
+
+function startMessagesRealtime() {
+  if (messagesRealtimeChannel) return;
+  messagesRealtimeChannel = sb.channel('admin-messages')
+    .on('postgres_changes', { event: '*', schema: 'public', table: 'messages' }, payload => {
+      if (payload.eventType === 'INSERT') {
+        DB_CACHE.messages = [payload.new, ...DB_CACHE.messages.filter(message => message.id !== payload.new.id)];
+        if (document.getElementById('app').style.display !== 'none') {
+          toast(`رسالة جديدة من ${payload.new.name || 'زائر'}`);
+        }
+      } else if (payload.eventType === 'UPDATE') {
+        DB_CACHE.messages = DB_CACHE.messages.map(message => message.id === payload.new.id ? payload.new : message);
+      } else if (payload.eventType === 'DELETE') {
+        DB_CACHE.messages = DB_CACHE.messages.filter(message => message.id !== payload.old.id);
+      }
+      updateUnreadMessageBadge();
+      if (sessionStorage.getItem('dms_admin_sec') === 'messages') navigate('messages');
+    })
+    .subscribe(status => {
+      if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+        toast('انقطع الاتصال اللحظي بالرسائل. تحقق من إعداد Realtime في Supabase.', 'error');
+      }
+    });
+}
+
+function stopMessagesRealtime() {
+  if (messagesRealtimeChannel) sb.removeChannel(messagesRealtimeChannel);
+  messagesRealtimeChannel = null;
+}
+
+function viewAdminMessage(id) {
+  const message = DB_CACHE.messages.find(item => item.id === id);
+  if (!message) return;
+  if (!message.is_read) setMessageStatus(id, 'is_read', true, false);
+  openModal(MESSAGE_TYPES[message.message_type] || 'تفاصيل الرسالة', `
+    <div class="form-row"><div><strong>الاسم:</strong> ${esc(message.name)}</div><div><strong>الهاتف:</strong> <span dir="ltr">${esc(message.phone)}</span></div></div>
+    <p style="margin:14px 0"><strong>تاريخ الإرسال:</strong> ${esc(formatMessageDate(message.created_at))}</p>
+    <div class="message-details"><strong>التفاصيل:</strong><br>${esc(message.details)}</div>
+    <div class="form-actions">
+      <button class="btn btn-secondary" onclick="closeModal()">إغلاق</button>
+      <button class="btn btn-success" onclick="replyToMessage('${esc(message.id)}')"><i class="fab fa-whatsapp"></i> الرد عبر واتساب</button>
+    </div>`);
+}
+
+function replyToMessage(id) {
+  const message = DB_CACHE.messages.find(item => item.id === id);
+  if (!message) return;
+  const rawPhone = message.phone.trim();
+  let phone = rawPhone.replace(/\D/g, '');
+  if (rawPhone.startsWith('+')) phone = rawPhone.slice(1).replace(/\D/g, '');
+  else if (phone.startsWith('00')) phone = phone.slice(2);
+  else if (phone.startsWith('0')) phone = '964' + phone.slice(1);
+  if (!phone) {
+    toast('رقم الهاتف غير صالح لفتح واتساب', 'error');
+    return;
+  }
+  const details = `مرحباً ${message.name}، بخصوص ${MESSAGE_TYPES[message.message_type] || 'رسالتك'}: ${message.details}`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(details)}`, '_blank', 'noopener');
+}
+
+async function setMessageStatus(id, field, value, refresh = true) {
+  if (field !== 'is_read' && field !== 'is_replied') return;
+  const { error } = await sb.from('messages').update({ [field]: value }).eq('id', id);
+  if (error) {
+    toast('تعذر تحديث حالة الرسالة: ' + error.message, 'error');
+    return;
+  }
+  DB_CACHE.messages = DB_CACHE.messages.map(message => message.id === id ? { ...message, [field]: value } : message);
+  updateUnreadMessageBadge();
+  if (refresh && sessionStorage.getItem('dms_admin_sec') === 'messages') navigate('messages');
+}
+
+async function deleteAdminMessage(id) {
+  if (!confirm('حذف هذه الرسالة نهائياً؟')) return;
+  const { error } = await sb.from('messages').delete().eq('id', id);
+  if (error) {
+    toast('تعذر حذف الرسالة: ' + error.message, 'error');
+    return;
+  }
+  DB_CACHE.messages = DB_CACHE.messages.filter(message => message.id !== id);
+  updateUnreadMessageBadge();
+  toast('تم حذف الرسالة');
+  navigate('messages');
+}
+
+let memberSearch = '';
+let memberStatusFilter = 'all';
+let membersLoading = false;
+let membersLoadError = '';
+let memberTogglingIds = new Set();
+
+function renderMembersAdmin() {
+  if (!messagesAdminReady) {
+    return `<div class="card"><div class="card-header"><h3>أعضاء الموقع</h3></div>
+      <div class="message-auth-note">تتطلب إدارة حسابات الأعضاء تسجيل دخول إداري آمن عبر Supabase Auth.</div>
+      <div class="form-actions"><button class="btn btn-primary" onclick="openMessagesAuthModal()"><i class="fas fa-lock"></i> تسجيل الدخول الآمن</button></div>
+    </div>`;
+  }
+
+  const activeCount = DB_CACHE.members.filter(member => member.is_active).length;
+  const pendingCount = DB_CACHE.members.length - activeCount;
+  return `<div class="card">
+    <div class="card-header">
+      <h3>الأعضاء المسجلون (${DB_CACHE.members.length})</h3>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="badge badge-success">مفعّلة: ${activeCount}</span>
+        <span class="badge badge-warning">بانتظار التفعيل: ${pendingCount}</span>
+        <button class="btn btn-secondary btn-sm" onclick="loadMembersAdmin()"><i class="fas fa-rotate"></i> تحديث</button>
+      </div>
+    </div>
+    <p class="sub" style="margin-bottom:14px">يمكنك تفعيل أو إيقاف عضوية أي عضو مباشرة بنقرة واحدة، أو تعديل بياناته. إيقاف العضوية يمنع تسجيل الدخول فوراً.</p>
+    ${membersLoadError ? `<p role="alert" style="margin-bottom:12px;color:var(--danger)">تعذر تحميل بيانات الأعضاء: ${esc(membersLoadError)}</p>` : ''}
+    <div class="search-box">
+      <input type="search" placeholder="ابحث بالاسم أو البريد أو الهاتف..." value="${esc(memberSearch)}" oninput="filterMembersAdmin(this.value)">
+      <select style="max-width:220px" onchange="memberStatusFilter=this.value; filterMembersAdmin(memberSearch)">
+        <option value="all" ${memberStatusFilter === 'all' ? 'selected' : ''}>كل الأعضاء (${DB_CACHE.members.length})</option>
+        <option value="active" ${memberStatusFilter === 'active' ? 'selected' : ''}>المفعّلون فقط (${activeCount})</option>
+        <option value="pending" ${memberStatusFilter === 'pending' ? 'selected' : ''}>بانتظار التفعيل (${pendingCount})</option>
+      </select>
+    </div>
+    ${membersLoading ? '<p style="text-align:center;padding:20px">جاري تحميل الأعضاء...</p>' : ''}
+    <div style="overflow-x:auto"><table class="table"><thead><tr><th>الاسم والهاتف</th><th>البريد الإلكتروني</th><th>حالة العضوية / البريد</th><th>تاريخ التسجيل</th><th>الإجراءات</th></tr></thead>
+      <tbody id="membersTableBody">${renderMembersRows()}</tbody></table></div>
+  </div>`;
+}
+
+function renderMembersRows() {
+  const query = memberSearch.trim().toLocaleLowerCase();
+  const members = DB_CACHE.members.filter(member => {
+    const matchesStatus = memberStatusFilter === 'all'
+      || (memberStatusFilter === 'active' && Boolean(member.is_active))
+      || (memberStatusFilter === 'pending' && !member.is_active);
+    if (!matchesStatus) return false;
+    return !query || [member.full_name, member.email, member.phone]
+      .some(value => String(value || '').toLocaleLowerCase().includes(query));
+  });
+  if (!members.length) return `<tr><td colspan="5" style="text-align:center;padding:24px;color:var(--muted)">${DB_CACHE.members.length ? 'لا توجد نتائج مطابقة.' : 'لا يوجد أعضاء مسجلون بعد.'}</td></tr>`;
+  return members.map(member => {
+    const isBusy = memberTogglingIds.has(member.id);
+    return `<tr>
+    <td><strong>${esc(member.full_name || 'بدون اسم')}</strong><div class="sub" dir="ltr">${esc(member.phone || '-')}</div></td>
+    <td dir="ltr">${esc(member.email)}</td>
+    <td><span class="badge ${member.is_active ? 'badge-success' : 'badge-warning'}">${member.is_active ? 'العضوية مفعّلة' : 'بانتظار التفعيل'}</span>
+      <div class="sub">${member.email_confirmed_at ? 'البريد مؤكّد' : 'البريد غير مؤكّد'}</div></td>
+    <td>${esc(member.created_at ? formatMessageDate(member.created_at) : '-')}<div class="sub">آخر دخول: ${esc(member.last_sign_in_at ? formatMessageDate(member.last_sign_in_at) : 'لم يسجّل الدخول بعد')}</div></td>
+    <td class="action-group" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+      <button class="btn btn-sm ${member.is_active ? 'btn-danger' : 'btn-success'}" ${isBusy ? 'disabled' : ''} onclick="toggleMemberActive('${esc(member.id)}', ${!member.is_active})">
+        <i class="fas ${isBusy ? 'fa-spinner fa-spin' : (member.is_active ? 'fa-user-slash' : 'fa-user-check')}"></i> ${member.is_active ? 'إيقاف العضوية' : 'تفعيل العضو'}
+      </button>
+      <button class="btn btn-sm btn-secondary" onclick="memberForm('${esc(member.id)}')"><i class="fas fa-edit"></i> تعديل</button>
+      <button class="btn btn-sm btn-warning" onclick="sendMemberPasswordReset('${esc(member.id)}')"><i class="fas fa-key"></i> رابط كلمة المرور</button>
+      ${member.email_confirmed_at ? '' : `<button class="btn btn-sm btn-secondary" onclick="resendMemberConfirmation('${esc(member.id)}')"><i class="fas fa-envelope"></i> تأكيد البريد</button>`}
+    </td>
+  </tr>`;
+  }).join('');
+}
+
+function filterMembersAdmin(value) {
+  memberSearch = value;
+  const body = document.getElementById('membersTableBody');
+  if (body) body.innerHTML = renderMembersRows();
+}
+
+async function toggleMemberActive(userId, nextActive) {
+  const member = DB_CACHE.members.find(item => item.id === userId);
+  if (!member) {
+    toast('لم يتم العثور على حساب العضو', 'error');
+    return;
+  }
+  memberTogglingIds.add(userId);
+  const body = document.getElementById('membersTableBody');
+  if (body) body.innerHTML = renderMembersRows();
+  try {
+    const { data, error } = await sb.functions.invoke('manage-members', {
+      body: {
+        action: 'toggle_active',
+        userId,
+        fullName: member.full_name || '',
+        phone: member.phone || '',
+        isActive: Boolean(nextActive)
+      }
+    });
+    if (error) throw error;
+    DB_CACHE.members = DB_CACHE.members.map(item => item.id === userId ? data.member : item);
+    toast(nextActive ? 'تم تفعيل عضوية المستخدم بنجاح' : 'تم إيقاف عضوية المستخدم');
+  } catch (error) {
+    console.error('Toggling member activation failed:', error);
+    toast('تعذر تحديث حالة التفعيل: ' + (error.message || 'حاول مجدداً'), 'error');
+  } finally {
+    memberTogglingIds.delete(userId);
+    if (sessionStorage.getItem('dms_admin_sec') === 'members') {
+      document.getElementById('content').innerHTML = renderMembersAdmin();
+    }
+  }
+}
+
+async function loadMembersAdmin(showNotice = true) {
+  if (!messagesAdminReady) return;
+  membersLoading = true;
+  membersLoadError = '';
+  if (sessionStorage.getItem('dms_admin_sec') === 'members') {
+    document.getElementById('content').innerHTML = renderMembersAdmin();
+  }
+  try {
+    const { data, error } = await sb.functions.invoke('manage-members', { body: { action: 'list' } });
+    if (error) throw error;
+    DB_CACHE.members = data.members || [];
+    membersLoading = false;
+    membersLoadError = '';
+    if (sessionStorage.getItem('dms_admin_sec') === 'members') {
+      document.getElementById('content').innerHTML = renderMembersAdmin();
+    }
+  } catch (error) {
+    membersLoading = false;
+    membersLoadError = error.message || 'تحقق من إعداد وظيفة manage-members في Supabase';
+    console.error('Loading registered members failed:', error);
+    if (showNotice) toast('تعذر تحميل الأعضاء: ' + (error.message || 'تحقق من إعداد وظيفة manage-members في Supabase'), 'error');
+    if (sessionStorage.getItem('dms_admin_sec') === 'members') {
+      document.getElementById('content').innerHTML = renderMembersAdmin();
+    }
+  }
+}
+
+function memberForm(userId) {
+  const member = DB_CACHE.members.find(item => item.id === userId);
+  if (!member) {
+    toast('لم يتم العثور على حساب العضو', 'error');
+    return;
+  }
+  openModal('تعديل بيانات العضو', `<form onsubmit="saveMember(event, '${esc(member.id)}')">
+    <div class="form-group"><label>الاسم</label><input name="fullName" maxlength="120" value="${esc(member.full_name || '')}"></div>
+    <div class="form-group"><label>رقم الهاتف</label><input name="phone" type="tel" maxlength="32" value="${esc(member.phone || '')}" dir="ltr"></div>
+    <label style="display:flex;align-items:center;gap:8px;font-weight:700"><input name="isActive" type="checkbox" ${member.is_active ? 'checked' : ''}> تفعيل العضوية والسماح بتسجيل الدخول</label>
+    <div class="form-actions"><button type="button" class="btn btn-secondary" onclick="closeModal()">إلغاء</button><button type="submit" class="btn btn-primary">حفظ التعديلات</button></div>
+  </form>`);
+}
+
+async function saveMember(e, userId) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  try {
+    const { data, error } = await sb.functions.invoke('manage-members', {
+      body: {
+        action: 'update',
+        userId,
+        fullName: form.elements.namedItem('fullName').value.trim(),
+        phone: form.elements.namedItem('phone').value.trim(),
+        isActive: form.elements.namedItem('isActive').checked
+      }
+    });
+    if (error) throw error;
+    DB_CACHE.members = DB_CACHE.members.map(member => member.id === userId ? data.member : member);
+    closeModal();
+    toast('تم تحديث بيانات العضو وحالة عضويته');
+    navigate('members');
+  } catch (error) {
+    console.error('Updating member failed:', error);
+    toast('تعذر تحديث العضو: ' + (error.message || 'تحقق من اتصال Supabase'), 'error');
+    submitButton.disabled = false;
+  }
+}
+
+async function sendMemberPasswordReset(userId) {
+  const member = DB_CACHE.members.find(item => item.id === userId);
+  if (!member) {
+    toast('لم يتم العثور على حساب العضو', 'error');
+    return;
+  }
+  if (!confirm('إرسال رابط إعادة تعيين كلمة المرور إلى ' + member.email + '؟')) return;
+  try {
+    const { error } = await sb.functions.invoke('manage-members', {
+      body: { action: 'send_password_reset', userId }
+    });
+    if (error) throw error;
+    toast('تم إرسال رابط إعادة تعيين كلمة المرور إلى بريد العضو');
+  } catch (error) {
+    console.error('Sending member password reset failed:', error);
+    toast('تعذر إرسال رابط إعادة التعيين: ' + (error.message || 'تحقق من إعداد البريد في Supabase'), 'error');
+  }
+}
+
+async function resendMemberConfirmation(userId) {
+  const member = DB_CACHE.members.find(item => item.id === userId);
+  if (!member) {
+    toast('لم يتم العثور على حساب العضو', 'error');
+    return;
+  }
+  if (!confirm('إعادة إرسال رسالة تأكيد البريد إلى ' + member.email + '؟')) return;
+  try {
+    const { error } = await sb.functions.invoke('manage-members', {
+      body: { action: 'resend_confirmation', userId }
+    });
+    if (error) throw error;
+    toast('إذا كان الحساب غير مؤكّد، فستصله رسالة تأكيد جديدة');
+  } catch (error) {
+    console.error('Resending member confirmation failed:', error);
+    toast('تعذر إرسال رسالة التأكيد: ' + (error.message || 'تحقق من إعداد البريد في Supabase'), 'error');
+  }
+}
+
 const SECTIONS = { 
   dashboard:{render: renderDashboard}, 
   customers:{render: renderCustomers}, 
+  members:{render: renderMembersAdmin},
   repairs:{render: renderRepairs}, 
   inventory:{render: renderInventory}, 
   invoices:{render: renderInvoices}, 
   accounts:{render: renderAccounts}, 
   employees:{render: renderEmployees}, 
   reports:{render: renderReports},
+  messages:{render: renderMessagesAdmin},
   categories:{render: renderCategoriesAdmin}, 
   products:{render: renderProductsAdmin}, 
   compatibilities:{render: renderCompatibilitiesAdmin},
@@ -1407,12 +2561,14 @@ const SECTIONS = {
 const SECTION_TITLES = { 
   dashboard:'لوحة التحكم', 
   customers:'الزبائن', 
+  members:'أعضاء الموقع',
   repairs:'الصيانة', 
   inventory:'المخزون', 
   invoices:'الفواتير', 
   accounts:'الحسابات', 
   employees:'الموظفون', 
   reports:'التقارير', 
+  messages:'الرسائل والتوصيات',
   categories:'أقسام الموقع', 
   products:'منتجات الموقع', 
   compatibilities:'قسم التوافقات',
@@ -1427,6 +2583,7 @@ function navigate(key) {
   document.getElementById('pageTitle').textContent = SECTION_TITLES[key];
   document.getElementById('content').innerHTML = SECTIONS[key].render();
   document.getElementById('sidebar').classList.remove('open');
+  if (key === 'members' && messagesAdminReady) loadMembersAdmin();
 }
 
 function renderDashboard() {
@@ -2210,6 +3367,10 @@ window.addEventListener('DOMContentLoaded', async () => {
   const btn = document.getElementById('loginBtn');
   try {
     await syncAllFromSupabase();
+    const { data: authData, error: authError } = await sb.auth.getSession();
+    if (authError) throw authError;
+    if (authData.session && !passwordRecoveryInProgress) await enforceCustomerMembership(authData.session);
+    else renderPublicAuthActions(null);
     btn.disabled = false;
     btn.innerHTML = '<i class="fas fa-sign-in-alt"></i> دخول';
     const currentView = sessionStorage.getItem('dms_view');
@@ -2229,3 +3390,4 @@ window.addEventListener('DOMContentLoaded', async () => {
 </script>
 </body>
 </html>
+Analyzing
